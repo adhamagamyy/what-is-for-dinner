@@ -1,0 +1,146 @@
+:root {
+    --main-color: #fe491f;
+    --second-color: #fca311;
+    --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    --text-dark_color: #2b2d42;
+    --text-light_color: #8d99ae;
+}
+
+text-main {
+  color: var(--main-color); 
+}
+.text-dark_color {
+  color: var(--text-dark_color); 
+}
+
+.bg-main-color {
+  background-color: var(--main-color); 
+}
+
+.bg-light_color {
+  background-color: var(--text-light_color); 
+}
+
+/*  text gradient */
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-full {
+  background: linear-gradient(135deg, var(--text-dark_color), var(--main-color), var(--second-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/*  background gradients */
+
+.bg-gradient-main {
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+}
+
+.bg-gradient-accent-color-main {
+  background: linear-gradient(135deg, var(--accent-color), var(--main-color));
+}
+
+.bg-gradient-second-accent-color {
+  background: linear-gradient(135deg, var(--second-color), var(--accent-color));
+}
+
+.bg-gradient-main-via {
+  background: linear-gradient(135deg, var(--main-color), var(--second-color), var(--accent-color));
+}
+
+.bg-gradient-second-main {
+  background: linear-gradient(135deg, var(--second-color), var(--main-color));
+}
+
+.bg-gradient-accent-color-second {
+  background: linear-gradient(135deg, var(--accent-color), var(--second-color));
+}
+
+
+.nav-icon{
+  width: 40px;
+  height: 40px;
+}
+
+.nav-action-icon {
+  color: var(--text-dark_color);
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-action-icon:hover {
+  color: var(--main-color);
+}
+
+/* -------------------------------- */
+/* Recipe of the Day Section Styles */
+/* -------------------------------- */
+
+
+.text-main {
+  color: var(--main-color) !important;
+}
+
+.bg-light-orange {
+  background: linear-gradient(135deg, #fff7ed 0%, #fffbeb 100%);
+}
+
+.btn-try-another {
+  background: linear-gradient(to right, var(--second-color), var(--main-color));
+  transition: all 0.3s ease;
+}
+
+.btn-try-another:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Tabs Styling */
+.recipe-tabs .nav-link {
+  color: var(--text-light_color);
+  border-bottom: 2px solid transparent !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.recipe-tabs .nav-link:hover {
+  color: var(--text-dark_color);
+}
+
+.recipe-tabs .nav-link.active {
+  color: var(--main-color) !important;
+  border-bottom: 2px solid var(--main-color) !important;
+  background: transparent !important;
+}
+
+/* Custom Scrollbar for tab contents */
+#recipeTabsContent::-webkit-scrollbar {
+  width: 6px;
+}
+#recipeTabsContent::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+#recipeTabsContent::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+#recipeTabsContent::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+
+.text-pink {
+  color: #d6336c;
+}
+.bg-pink-subtle {
+  background-color: #fce4ec;
+}
